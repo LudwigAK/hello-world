@@ -1,12 +1,11 @@
-//这是测试，一个错误的修改。
+
 
             Random r = new Random();
             int secretNum = r.Next(1, 101); // 1~100，包含两端
             int guessNum = 0;
             int count = 0;
 
-            Console.WriteLine("欢迎来到猜数字游戏！");
-            Console.WriteLine("我已经生成了一个1-100之间的数字，猜猜看是多少？");
+            Console.WriteLine("现在已经随机生成了一个1-100的数字，猜猜看是多少？");
 
             while (guessNum != secretNum)
             {
@@ -40,4 +39,3 @@
             }
 
             Console.WriteLine($"猜对啦！答案就是 {secretNum}，你一共猜了 {count} 次");
-
