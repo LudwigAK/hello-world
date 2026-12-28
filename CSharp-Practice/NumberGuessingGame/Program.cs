@@ -10,7 +10,7 @@
             Console.WriteLine("2. 普通模式");
             Console.WriteLine("3. 困难模式");
 
-            Console.WriteLine("现在已经随机生成了一个1-100的数字，猜猜看是多少？");
+            Console.WriteLine("B分支：准备开始猜推理数字！");
 
             while (guessNum != secretNum)
             {
