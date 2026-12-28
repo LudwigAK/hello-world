@@ -5,6 +5,11 @@
             int guessNum = 0;
             int count = 0;
 
+            Console.WriteLine("请选择游戏难度：");
+            Console.WriteLine("1. 简单模式");
+            Console.WriteLine("2. 普通模式");
+            Console.WriteLine("3. 困难模式");
+
             Console.WriteLine("现在已经随机生成了一个1-100的数字，猜猜看是多少？");
 
             while (guessNum != secretNum)
