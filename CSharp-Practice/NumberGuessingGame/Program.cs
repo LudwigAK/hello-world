@@ -10,7 +10,7 @@
             Console.WriteLine("2. 普通模式");
             Console.WriteLine("3. 困难模式");
 
-            Console.WriteLine("B分支：准备开始猜推理数字！");
+            Console.WriteLine("准备开始猜数字游戏！");
 
             while (guessNum != secretNum)
             {
